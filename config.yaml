@@ -7,7 +7,7 @@ site:
   eyebrow: Welcome to
   heading: home.example.com
   name: Your name
-  tagline: Personal services and shortcuts.
+  tagline: Personal services, shortcuts and more.
   description: Personal link hub for services on this host.
   footer: Static link hub. Add a site by editing config.yaml.
 
